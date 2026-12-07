@@ -3,7 +3,8 @@ FROM node:${NODE_VERSION}-alpine3.24
 
 LABEL org.opencontainers.image.source="https://github.com/Countingup/docker-node"
 
-RUN apk add --no-cache --update --upgrade \
+RUN apk upgrade --no-cache && \
+    apk add --no-cache --update --upgrade \
     git \
     openssh-client \
     make \
