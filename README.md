@@ -20,6 +20,7 @@ Includes:
 
 | Date       | Description                                                           |
 |------------|-----------------------------------------------------------------------| 
+| 2026-12-14 | Update npm's bundled brace-expansion for security vulns               |
 | 2026-12-14 | Rebuild for latest nodejs 22 (22.24.0), sqlite and python             |
 | 2026-12-03 | Rebuild to update base image for security vulnerabilities             |
 | 2026-11-23 | Rebuild for security vulns (openssl, urllib3, cryptography)           |
